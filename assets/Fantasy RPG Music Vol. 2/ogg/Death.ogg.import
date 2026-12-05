@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bhv06or8jr7st"
+path="res://.godot/imported/Death.ogg-fd560f02925a7b1c86d969243be884de.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/ogg/Death.ogg"
+dest_files=["res://.godot/imported/Death.ogg-fd560f02925a7b1c86d969243be884de.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

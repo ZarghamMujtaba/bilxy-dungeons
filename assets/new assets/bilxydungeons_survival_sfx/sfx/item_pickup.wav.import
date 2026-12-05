@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://kavi2vqcuq6w"
+path="res://.godot/imported/item_pickup.wav-3004a1b2b2585eff853e1db840509912.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/item_pickup.wav"
+dest_files=["res://.godot/imported/item_pickup.wav-3004a1b2b2585eff853e1db840509912.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

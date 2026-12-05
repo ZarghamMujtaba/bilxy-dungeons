@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://gjuh3mgqgsjb"
+path="res://.godot/imported/footstep_grass_2.wav-d2154bcebab211ac30ebb3d802d01787.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/footstep_grass_2.wav"
+dest_files=["res://.godot/imported/footstep_grass_2.wav-d2154bcebab211ac30ebb3d802d01787.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

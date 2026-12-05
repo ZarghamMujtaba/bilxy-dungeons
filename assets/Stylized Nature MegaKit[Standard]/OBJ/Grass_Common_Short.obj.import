@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b606yqe63abwp"
+path="res://.godot/imported/Grass_Common_Short.obj-a6df1e3d34db7e55dea76dd450e66b45.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Grass_Common_Short.obj-a6df1e3d34db7e55dea76dd450e66b45.mesh"]
+
+source_file="res://assets/Stylized Nature MegaKit[Standard]/OBJ/Grass_Common_Short.obj"
+dest_files=["res://.godot/imported/Grass_Common_Short.obj-a6df1e3d34db7e55dea76dd450e66b45.mesh", "res://.godot/imported/Grass_Common_Short.obj-a6df1e3d34db7e55dea76dd450e66b45.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

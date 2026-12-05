@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://co2v8epj724an"
+path="res://.godot/imported/Light Ambient 5 (Loop).ogg-37fa2b1357b5ab69afadcad1cca3b7bb.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/ogg/Light Ambient 5 (Loop).ogg"
+dest_files=["res://.godot/imported/Light Ambient 5 (Loop).ogg-37fa2b1357b5ab69afadcad1cca3b7bb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

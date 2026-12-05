@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cwop2hfowh3ns"
+path="res://.godot/imported/cave_ambience_loop.wav-a814e145cdd78bd8384d3727e15f14e8.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/cave_ambience_loop.wav"
+dest_files=["res://.godot/imported/cave_ambience_loop.wav-a814e145cdd78bd8384d3727e15f14e8.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

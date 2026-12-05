@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cb1o6dwiqc3no"
+path="res://.godot/imported/Vehicle_Truck.obj-2a7bfb895356e1f3575ade7dd62ea2bb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Vehicle_Truck.obj-2a7bfb895356e1f3575ade7dd62ea2bb.mesh"]
+
+source_file="res://assets/Characters/Vehicles/OBJ/Vehicle_Truck.obj"
+dest_files=["res://.godot/imported/Vehicle_Truck.obj-2a7bfb895356e1f3575ade7dd62ea2bb.mesh", "res://.godot/imported/Vehicle_Truck.obj-2a7bfb895356e1f3575ade7dd62ea2bb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

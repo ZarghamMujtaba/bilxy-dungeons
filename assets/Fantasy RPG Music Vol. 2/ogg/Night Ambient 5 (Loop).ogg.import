@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c3l0nue424haj"
+path="res://.godot/imported/Night Ambient 5 (Loop).ogg-94262e9ac1f92902173394e9e1680a47.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/ogg/Night Ambient 5 (Loop).ogg"
+dest_files=["res://.godot/imported/Night Ambient 5 (Loop).ogg-94262e9ac1f92902173394e9e1680a47.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

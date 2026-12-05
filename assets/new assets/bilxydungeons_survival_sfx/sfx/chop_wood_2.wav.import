@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c7ye1v2kxffaf"
+path="res://.godot/imported/chop_wood_2.wav-1d318ab6e61dfae0d34e9b476fb236b3.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/chop_wood_2.wav"
+dest_files=["res://.godot/imported/chop_wood_2.wav-1d318ab6e61dfae0d34e9b476fb236b3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d0bdd6o8lffuy"
+path="res://.godot/imported/Light Ambient 3 (Loop).ogg-613d17aaca46f6187367e1a1db7cb477.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/ogg/Light Ambient 3 (Loop).ogg"
+dest_files=["res://.godot/imported/Light Ambient 3 (Loop).ogg-613d17aaca46f6187367e1a1db7cb477.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

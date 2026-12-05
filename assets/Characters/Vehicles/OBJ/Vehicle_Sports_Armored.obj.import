@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://brkaq7ohoy0e3"
+path="res://.godot/imported/Vehicle_Sports_Armored.obj-aab224d829bcd9a8e17dbe79ca3ba7ae.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Vehicle_Sports_Armored.obj-aab224d829bcd9a8e17dbe79ca3ba7ae.mesh"]
+
+source_file="res://assets/Characters/Vehicles/OBJ/Vehicle_Sports_Armored.obj"
+dest_files=["res://.godot/imported/Vehicle_Sports_Armored.obj-aab224d829bcd9a8e17dbe79ca3ba7ae.mesh", "res://.godot/imported/Vehicle_Sports_Armored.obj-aab224d829bcd9a8e17dbe79ca3ba7ae.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

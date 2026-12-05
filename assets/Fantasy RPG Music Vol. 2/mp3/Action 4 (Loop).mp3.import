@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cmx6arwti1ikf"
+path="res://.godot/imported/Action 4 (Loop).mp3-e0595620a1392018cb724b0ba3869063.mp3str"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/mp3/Action 4 (Loop).mp3"
+dest_files=["res://.godot/imported/Action 4 (Loop).mp3-e0595620a1392018cb724b0ba3869063.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

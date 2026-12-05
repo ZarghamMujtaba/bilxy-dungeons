@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dld6skslkrb0p"
+path="res://.godot/imported/thunder.wav-e3a06b41cadbf2490952fe7f1ce57403.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/thunder.wav"
+dest_files=["res://.godot/imported/thunder.wav-e3a06b41cadbf2490952fe7f1ce57403.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

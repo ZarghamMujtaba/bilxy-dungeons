@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bl5rqymxr37ee"
+path="res://.godot/imported/Pine_4.obj-6c7fd0f33b1f5585e9d2a75c1331e358.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Pine_4.obj-6c7fd0f33b1f5585e9d2a75c1331e358.mesh"]
+
+source_file="res://assets/Stylized Nature MegaKit[Standard]/OBJ/Pine_4.obj"
+dest_files=["res://.godot/imported/Pine_4.obj-6c7fd0f33b1f5585e9d2a75c1331e358.mesh", "res://.godot/imported/Pine_4.obj-6c7fd0f33b1f5585e9d2a75c1331e358.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

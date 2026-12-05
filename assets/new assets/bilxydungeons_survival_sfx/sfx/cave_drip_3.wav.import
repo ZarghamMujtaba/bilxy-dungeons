@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://i5e4ls727uxa"
+path="res://.godot/imported/cave_drip_3.wav-43937c63734ef4a451d3a9fd4d3a14c2.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/cave_drip_3.wav"
+dest_files=["res://.godot/imported/cave_drip_3.wav-43937c63734ef4a451d3a9fd4d3a14c2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

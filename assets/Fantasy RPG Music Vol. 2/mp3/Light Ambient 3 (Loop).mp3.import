@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dvsg8pe3ti6xd"
+path="res://.godot/imported/Light Ambient 3 (Loop).mp3-99817a5666512a993bdb98cc6fd44f15.mp3str"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/mp3/Light Ambient 3 (Loop).mp3"
+dest_files=["res://.godot/imported/Light Ambient 3 (Loop).mp3-99817a5666512a993bdb98cc6fd44f15.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

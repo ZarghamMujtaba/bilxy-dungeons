@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://k185u8uw6fub"
+path="res://.godot/imported/Victory.mp3-f5f32f6179894a6ed0aedbda8bd8cb79.mp3str"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/mp3/Victory.mp3"
+dest_files=["res://.godot/imported/Victory.mp3-f5f32f6179894a6ed0aedbda8bd8cb79.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

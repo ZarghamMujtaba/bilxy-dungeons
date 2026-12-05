@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cavq1fat2mtpk"
+path="res://.godot/imported/chest_open.wav-92c1899b8db45b56cab0b1d310a78902.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/chest_open.wav"
+dest_files=["res://.godot/imported/chest_open.wav-92c1899b8db45b56cab0b1d310a78902.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

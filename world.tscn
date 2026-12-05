@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bngnyxvs82sco"]
+
+[ext_resource type="PackedScene" uid="uid://bbtmyr14gicws" path="res://hero.tscn" id="1_f3sb7"]
+[ext_resource type="Script" uid="uid://csx7y3nrcxiso" path="res://Scripts/world_builder.gd" id="1_fj7yv"]
+[ext_resource type="Script" uid="uid://b837bnevjt53q" path="res://Scripts/day_night_cycle.gd" id="3_tlwt5"]
+[ext_resource type="Script" uid="uid://pvkamkn3cx4a" path="res://Scripts/zombie_spawner.gd" id="4_aqk2v"]
+[ext_resource type="Script" path="res://Scripts/house_builder.gd" id="5_house"]
+[ext_resource type="Script" path="res://Scripts/level_manager.gd" id="6_lvl"]
+
+[node name="World" type="Node3D" unique_id=841863359]
+script = ExtResource("1_fj7yv")
+
+[node name="Hero" parent="." unique_id=1904780640 instance=ExtResource("1_f3sb7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="DayNight" type="Node" parent="." unique_id=202029000]
+script = ExtResource("3_tlwt5")
+
+[node name="ZombieSpawner" type="Node" parent="." unique_id=855077318]
+script = ExtResource("4_aqk2v")
+
+[node name="House" type="Node3D" parent="." unique_id=911002301]
+script = ExtResource("5_house")
+
+[node name="LevelManager" type="Node" parent="." unique_id=911002302]
+script = ExtResource("6_lvl")

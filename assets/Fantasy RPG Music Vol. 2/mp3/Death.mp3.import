@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://f1v7ar3ucg74"
+path="res://.godot/imported/Death.mp3-501e56b127f14d82240ff044ce945958.mp3str"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/mp3/Death.mp3"
+dest_files=["res://.godot/imported/Death.mp3-501e56b127f14d82240ff044ce945958.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

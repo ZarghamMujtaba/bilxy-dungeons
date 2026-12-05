@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://bbtmyr14gicws" path="res://hero.tscn" id="1_hero"]
+[ext_resource type="Script" path="res://Scripts/world_l2_builder.gd" id="2_wl2"]
+[ext_resource type="Script" path="res://Scripts/day_night_cycle.gd" id="3_dn"]
+[ext_resource type="Script" path="res://Scripts/zombie_spawner.gd" id="4_sp"]
+[ext_resource type="Script" path="res://Scripts/level2_manager.gd" id="5_lm2"]
+
+[node name="WorldL2" type="Node3D"]
+script = ExtResource("2_wl2")
+
+[node name="Hero" parent="." instance=ExtResource("1_hero")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -370, 1.5, 370)
+
+[node name="DayNight" type="Node" parent="."]
+script = ExtResource("3_dn")
+total_nights = 14
+starting_day_number = 8
+starting_night_number = 7
+
+[node name="ZombieSpawner" type="Node" parent="."]
+script = ExtResource("4_sp")
+level2_mode = true
+
+[node name="LevelManager" type="Node" parent="."]
+script = ExtResource("5_lm2")

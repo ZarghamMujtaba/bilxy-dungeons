@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://kci5jllpondb"
+path="res://.godot/imported/Stair_Interior_SolidExtended.obj-51dfea7df304fa318affbd78839558de.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Stair_Interior_SolidExtended.obj-51dfea7df304fa318affbd78839558de.mesh"]
+
+source_file="res://assets/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/OBJ/Stair_Interior_SolidExtended.obj"
+dest_files=["res://.godot/imported/Stair_Interior_SolidExtended.obj-51dfea7df304fa318affbd78839558de.mesh", "res://.godot/imported/Stair_Interior_SolidExtended.obj-51dfea7df304fa318affbd78839558de.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

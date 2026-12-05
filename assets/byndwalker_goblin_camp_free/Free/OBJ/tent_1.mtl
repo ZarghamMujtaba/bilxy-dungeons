@@ -1,0 +1,13 @@
+# Blender 5.1.1 MTL File: 'goblin_camp.blend'
+# www.blender.org
+
+newmtl byndwalker_color_palette
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd D:/Projects/Blender/goblin-camp/textures/byndwalker_base_color.png
+map_Ns D:/Projects/Blender/goblin-camp/textures/byndwalker_metallic_and_roughness.png
+map_refl D:/Projects/Blender/goblin-camp/textures/byndwalker_metallic_and_roughness.png
+map_Ke D:/Projects/Blender/goblin-camp/textures/byndwalker_emission.png

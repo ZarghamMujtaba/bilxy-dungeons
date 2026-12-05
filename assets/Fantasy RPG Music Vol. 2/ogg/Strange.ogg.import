@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b761wwv1laj22"
+path="res://.godot/imported/Strange.ogg-c463f95b22a2f4d2d3d619ae8c60f8c3.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/ogg/Strange.ogg"
+dest_files=["res://.godot/imported/Strange.ogg-c463f95b22a2f4d2d3d619ae8c60f8c3.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

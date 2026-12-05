@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bhxuyikubwoc4"
+path="res://.godot/imported/night_crickets_loop.wav-0ed78964d5539cfc9dc920059977fd9f.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/night_crickets_loop.wav"
+dest_files=["res://.godot/imported/night_crickets_loop.wav-0ed78964d5539cfc9dc920059977fd9f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

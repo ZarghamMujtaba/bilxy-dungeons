@@ -1,0 +1,48 @@
+# Godot 4+ caches & local runtime state
+.godot/
+/android/
+export/
+builds/
+override.cfg
+save_game.json
+progression.json
+*.apk
+*.aab
+*.exe
+*.pck
+*.tmp
+*.log
+*.bak
+*.orig
+*.swp
+
+# OS & Archive junk
+__MACOSX/
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Duplicate source formats (Godot uses glTF + Textures)
+assets/Stylized Nature MegaKit[Standard]/FBX/
+assets/Stylized Nature MegaKit[Standard]/FBX (Unity)/
+assets/Stylized Nature MegaKit[Standard]/OBJ/
+assets/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/FBX/
+assets/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/OBJ/
+assets/Modular Character Outfits - Fantasy[Standard]/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/
+assets/Universal Animation Library[Standard]/Unity/
+
+# Duplicate WAV pack & unused packs (game uses Fantasy RPG Music mp3 loops)
+assets/Fantasy RPG Music Vol. 2/wav/
+assets/Magic School Castle/
+assets/Vinden castle/
+assets/GLB Files/
+assets/AssetPack/
+assets/carrot-isometric/
+assets/carrot-sidescroller/
+assets/Cat_Spine_01/
+assets/stone-mansion-kit-example/
+assets/Stylized Trees/
+assets/brackeys_vfx_bundle/brackeys_vfx_bundle/particles/opague/

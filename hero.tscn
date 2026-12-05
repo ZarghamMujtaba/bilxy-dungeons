@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bbtmyr14gicws"]
+
+[ext_resource type="Script" uid="uid://sfy1w32xsq4x" path="res://Scripts/hero_character.gd" id="1_780bu"]
+[ext_resource type="Script" uid="uid://4jjyxru7vyte" path="res://Scripts/player_combat.gd" id="2_p1r5x"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cmq4m"]
+radius = 0.34
+height = 1.92
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_cmq4m"]
+radius = 0.34
+height = 1.92
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fj7yv"]
+albedo_color = Color(1, 0.12156863, 1, 1)
+
+[node name="Hero" type="CharacterBody3D" unique_id=1904780640]
+collision_mask = 3
+script = ExtResource("1_780bu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1846007012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.96, 0)
+shape = SubResource("CapsuleShape3D_cmq4m")
+
+[node name="Model" type="Node3D" parent="." unique_id=1415370663]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Model" unique_id=948260578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.96, 0)
+mesh = SubResource("CapsuleMesh_cmq4m")
+surface_material_override/0 = SubResource("StandardMaterial3D_fj7yv")
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=1866358464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=1163302663]
+collision_mask = 1
+spring_length = 3.5
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=1367586581]
+
+[node name="PlayerCombat" type="Node" parent="." unique_id=1299200250]
+script = ExtResource("2_p1r5x")

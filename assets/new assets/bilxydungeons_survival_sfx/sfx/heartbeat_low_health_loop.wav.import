@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://crhxo4lm7n2pc"
+path="res://.godot/imported/heartbeat_low_health_loop.wav-f21d6ee39af275fea4d26a8b96f5749d.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/heartbeat_low_health_loop.wav"
+dest_files=["res://.godot/imported/heartbeat_low_health_loop.wav-f21d6ee39af275fea4d26a8b96f5749d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

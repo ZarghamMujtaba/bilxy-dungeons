@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dhq816vpkccuk"
+path="res://.godot/imported/Zombie_Ribcage.obj-23e0ec2d3e2faf00500153f5f7ebd56a.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Zombie_Ribcage.obj-23e0ec2d3e2faf00500153f5f7ebd56a.mesh"]
+
+source_file="res://assets/Characters/Characters/OBJ/Zombie_Ribcage.obj"
+dest_files=["res://.godot/imported/Zombie_Ribcage.obj-23e0ec2d3e2faf00500153f5f7ebd56a.mesh", "res://.godot/imported/Zombie_Ribcage.obj-23e0ec2d3e2faf00500153f5f7ebd56a.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

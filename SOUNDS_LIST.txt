@@ -1,0 +1,89 @@
+BILXY DUNGEONS - LEVEL 1 SOUNDS LIST
+======================================
+
+Folder jahan sound files rakhni hain:
+  assets/audio/   (Godot path: res://assets/audio/)
+
+Supported formats (priority order):
+  1. .ogg  (recommended for music & SFX)
+  2. .wav
+  3. .mp3
+
+Note:
+  Survival SFX Pack (assets/new assets/bilxydungeons_survival_sfx/sfx/) ab active hai!
+  Footsteps (grass/dirt/wood/stone), Chop Wood (x3), Mine Rock (x3), Rock Debris,
+  Sword Swing/Clang/Unsheathe, Hit Flesh (x3), Craft Hammer (x2), Door Creak, Torch Ignite,
+  Thunder, Level Up Chime, Monster Growls/Screech, Wind/Night Crickets/Fire Crackle/Heartbeat
+  loops sab live wired hain. BGM aur baqi UI sounds assets/audio/ se load hote hain.
+
+----------------------------------------------------------------------
+1. BACKGROUND MUSIC (3 files - loop hoti hain)
+----------------------------------------------------------------------
+[ ] bgm_menu       - Main Menu aur Character Select screen ka music
+[ ] bgm_day        - Din ke waqt jungle ambience / background music
+[ ] bgm_night      - Raat ke waqt dark / suspense background music
+
+----------------------------------------------------------------------
+2. PLAYER MOVEMENT & TOOLS (6 files)
+----------------------------------------------------------------------
+[ ] footstep_grass - Jungle mein chalne / bhaagne par qadmon ki awaz
+[ ] footstep_wood  - Ghar ke andar chalne par wooden floor ki awaz
+[ ] jump           - Jump karne par
+[ ] land           - Jump ke baad zameen par girne par
+[ ] dodge          - [Q] se dodge roll karne par
+[ ] equip          - Hotbar (1-3) se Hammer/Pickaxe switch karne par
+
+----------------------------------------------------------------------
+3. COMBAT & ZOMBIES (6 files)
+----------------------------------------------------------------------
+[ ] swing          - Hawa mein punch ya weapon swing karne par
+[ ] hit_zombie     - Zombie ko attack lagne par
+[ ] player_hurt    - Player ko zombie se damage milne par
+[ ] zombie_groan   - Zombie paas ghoomte waqt cheekh / groan
+[ ] zombie_attack  - Zombie ke attack / bite karne par
+[ ] zombie_die     - Zombie marne par
+
+----------------------------------------------------------------------
+4. RESOURCE GATHERING (4 files)
+----------------------------------------------------------------------
+[ ] chop_wood      - Ped (tree) kaatne par
+[ ] mine_stone     - Hammer/Pickaxe se bada pathar todne par
+[ ] clink_locked   - Bina Hammer ke pathar par maarne par
+[ ] pickup         - Zameen se pebble (+Stone) uthane par
+
+----------------------------------------------------------------------
+5. CRAFTING, TORCH & HOUSE (7 files)
+----------------------------------------------------------------------
+[ ] craft          - Bench, Hammer, Pickaxe, ya Torch craft karne par
+[ ] build          - House Tier build ya upgrade karne par
+[ ] house_break    - Outdated house zombies ke haathon tootne par
+[ ] door_open      - Ghar ka darwaza kholne par [E]
+[ ] door_close     - Ghar ka darwaza band karne par [E]
+[ ] torch_light    - Torch jalane par [T] / [4]
+[ ] torch_off      - Torch bujhane par
+
+----------------------------------------------------------------------
+6. DAY/NIGHT, OBJECTIVES & UI (9 files)
+----------------------------------------------------------------------
+[ ] night_start    - Raat shuru hone par
+[ ] day_start      - Subah hone par
+[ ] objective_done - Objective complete hone / loading finish par
+[ ] victory        - Level 1 jeetne par
+[ ] defeat         - Player ki HP 0 hone par
+[ ] ui_click       - Menu buttons dabane par
+[ ] ui_open        - Crafting ya Pause menu kholne par
+[ ] ui_close       - Crafting ya Pause menu band karne par
+[ ] ui_error       - Saman / Hammer / Bench kam hone par warning sound
+
+----------------------------------------------------------------------
+TOP 10 PRIORITY SOUNDS (sabse pehle replace karne ke liye):
+  1. bgm_day
+  2. bgm_night
+  3. swing
+  4. hit_zombie
+  5. chop_wood
+  6. mine_stone
+  7. zombie_groan
+  8. zombie_die
+  9. player_hurt
+ 10. footstep_grass

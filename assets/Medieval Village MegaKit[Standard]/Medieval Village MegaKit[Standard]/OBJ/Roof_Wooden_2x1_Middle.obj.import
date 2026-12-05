@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bd3ydlsw2skxu"
+path="res://.godot/imported/Roof_Wooden_2x1_Middle.obj-7a15b6469e24a2c8c0edc1e230db917f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Roof_Wooden_2x1_Middle.obj-7a15b6469e24a2c8c0edc1e230db917f.mesh"]
+
+source_file="res://assets/Medieval Village MegaKit[Standard]/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1_Middle.obj"
+dest_files=["res://.godot/imported/Roof_Wooden_2x1_Middle.obj-7a15b6469e24a2c8c0edc1e230db917f.mesh", "res://.godot/imported/Roof_Wooden_2x1_Middle.obj-7a15b6469e24a2c8c0edc1e230db917f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

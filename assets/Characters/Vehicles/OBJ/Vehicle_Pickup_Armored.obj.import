@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://kg23esx43rd7"
+path="res://.godot/imported/Vehicle_Pickup_Armored.obj-d6db15e4017bb61ee44a828de6e5faf0.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Vehicle_Pickup_Armored.obj-d6db15e4017bb61ee44a828de6e5faf0.mesh"]
+
+source_file="res://assets/Characters/Vehicles/OBJ/Vehicle_Pickup_Armored.obj"
+dest_files=["res://.godot/imported/Vehicle_Pickup_Armored.obj-d6db15e4017bb61ee44a828de6e5faf0.mesh", "res://.godot/imported/Vehicle_Pickup_Armored.obj-d6db15e4017bb61ee44a828de6e5faf0.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

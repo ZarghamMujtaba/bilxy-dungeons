@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dqnkg3tnf0yke"
+
+[deps]
+
+files=["res://assets/Village_Builder_Free/Village_Builder/Contents.group.translation", "res://assets/Village_Builder_Free/Village_Builder/Contents.edition.translation", "res://assets/Village_Builder_Free/Village_Builder/Contents.width.translation", "res://assets/Village_Builder_Free/Village_Builder/Contents.depth.translation", "res://assets/Village_Builder_Free/Village_Builder/Contents.height.translation", "res://assets/Village_Builder_Free/Village_Builder/Contents.triangles.translation"]
+
+source_file="res://assets/Village_Builder_Free/Village_Builder/Contents.csv"
+dest_files=["res://assets/Village_Builder_Free/Village_Builder/Contents.group.translation", "res://assets/Village_Builder_Free/Village_Builder/Contents.edition.translation", "res://assets/Village_Builder_Free/Village_Builder/Contents.width.translation", "res://assets/Village_Builder_Free/Village_Builder/Contents.depth.translation", "res://assets/Village_Builder_Free/Village_Builder/Contents.height.translation", "res://assets/Village_Builder_Free/Village_Builder/Contents.triangles.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

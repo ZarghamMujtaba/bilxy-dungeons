@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cxu7c3h43tr2r"
+path="res://.godot/imported/Ambient 7.ogg-d1d638fa32833ba05b13baa4d68f1278.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/ogg/Ambient 7.ogg"
+dest_files=["res://.godot/imported/Ambient 7.ogg-d1d638fa32833ba05b13baa4d68f1278.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

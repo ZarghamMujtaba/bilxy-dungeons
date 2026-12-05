@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://pdg2vjqpossd"
+path="res://.godot/imported/Street_Turn.obj-8f546b07bc01669dba509ba31611352c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Street_Turn.obj-8f546b07bc01669dba509ba31611352c.mesh"]
+
+source_file="res://assets/Characters/Environment/OBJ/Street_Turn.obj"
+dest_files=["res://.godot/imported/Street_Turn.obj-8f546b07bc01669dba509ba31611352c.mesh", "res://.godot/imported/Street_Turn.obj-8f546b07bc01669dba509ba31611352c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

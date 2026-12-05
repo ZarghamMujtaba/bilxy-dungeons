@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bbyq3nkqndb4d"
+path="res://.godot/imported/footstep_dirt_2.wav-9a9e8f6d8e30b79a14a6a15d5a11a92f.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/footstep_dirt_2.wav"
+dest_files=["res://.godot/imported/footstep_dirt_2.wav-9a9e8f6d8e30b79a14a6a15d5a11a92f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

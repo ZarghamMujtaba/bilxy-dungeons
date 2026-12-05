@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cgmxxqaquy4fc"
+path="res://.godot/imported/Plant_7.obj-abd568c6319646137d9f61a172282c13.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Plant_7.obj-abd568c6319646137d9f61a172282c13.mesh"]
+
+source_file="res://assets/Stylized Nature MegaKit[Standard]/OBJ/Plant_7.obj"
+dest_files=["res://.godot/imported/Plant_7.obj-abd568c6319646137d9f61a172282c13.mesh", "res://.godot/imported/Plant_7.obj-abd568c6319646137d9f61a172282c13.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

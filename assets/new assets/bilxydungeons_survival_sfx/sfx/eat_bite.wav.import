@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://55vsexqbkn7s"
+path="res://.godot/imported/eat_bite.wav-15cbac93f5ad7ea919f2b9bd6e77705a.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/eat_bite.wav"
+dest_files=["res://.godot/imported/eat_bite.wav-15cbac93f5ad7ea919f2b9bd6e77705a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

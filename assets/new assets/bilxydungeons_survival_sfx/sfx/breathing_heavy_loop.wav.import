@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://rcv7m7xgtwhf"
+path="res://.godot/imported/breathing_heavy_loop.wav-615dbf61a29432fa1fad03bc55c7a1e1.sample"
+
+[deps]
+
+source_file="res://assets/new assets/bilxydungeons_survival_sfx/sfx/breathing_heavy_loop.wav"
+dest_files=["res://.godot/imported/breathing_heavy_loop.wav-615dbf61a29432fa1fad03bc55c7a1e1.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b4kd5tp3xd7xe"
+path="res://.godot/imported/TwistedTree_3.obj-6e6fd834442265136b28b24ee0e6543d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/TwistedTree_3.obj-6e6fd834442265136b28b24ee0e6543d.mesh"]
+
+source_file="res://assets/Stylized Nature MegaKit[Standard]/OBJ/TwistedTree_3.obj"
+dest_files=["res://.godot/imported/TwistedTree_3.obj-6e6fd834442265136b28b24ee0e6543d.mesh", "res://.godot/imported/TwistedTree_3.obj-6e6fd834442265136b28b24ee0e6543d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

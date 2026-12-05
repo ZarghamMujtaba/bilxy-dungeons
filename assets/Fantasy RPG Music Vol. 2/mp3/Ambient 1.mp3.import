@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bxyodynanvemd"
+path="res://.godot/imported/Ambient 1.mp3-56de419c9c754c75d71a23cf190f95c0.mp3str"
+
+[deps]
+
+source_file="res://assets/Fantasy RPG Music Vol. 2/mp3/Ambient 1.mp3"
+dest_files=["res://.godot/imported/Ambient 1.mp3-56de419c9c754c75d71a23cf190f95c0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
